@@ -1,0 +1,6 @@
+# A notation that does not describe a change, kept here as the reason the check exists.
+# Places 1 and 5 on six bells leave one bell below place 5 and one above it with
+# nobody to swap with, so this file is refused rather than rung.
+name Not A Method
+stage 6
+notation &-15-15-15,12

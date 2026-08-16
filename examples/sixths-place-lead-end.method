@@ -1,0 +1,6 @@
+# The hunting of Plain Bob Minor with the lead end change moved to the back, which is
+# not a named method: it is here because it makes the lead head rounds, so its plain
+# course is a single lead. Every property of it is worked out by the tool.
+name Sixths Place Lead End
+stage 6
+notation &-16-16-16,16

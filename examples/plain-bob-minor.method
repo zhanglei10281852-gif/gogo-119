@@ -1,0 +1,7 @@
+# Plain Bob Minor, the method most of this tool's examples use.
+# The lead is written palindromically: six changes, reflected, then the lead end.
+name Plain Bob Minor
+stage 6
+notation &-16-16-16,12
+call - bob 14
+call s single 1234

@@ -1,0 +1,6 @@
+# Plain Bob Major: the same shape on eight bells.
+name Plain Bob Major
+stage 8
+notation &-18-18-18-18,12
+call - bob 14
+call s single 1234
