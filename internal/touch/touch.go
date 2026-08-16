@@ -95,7 +95,9 @@ func Compose(m method.Method, plan string, repeat int) (Touch, error) {
 	if err != nil {
 		return Touch{}, err
 	}
+	held := m
 	out := Touch{
+		method:    &held,
 		Plan:      []string{},
 		Rows:      truth.Block{},
 		LeadHeads: []row.Row{rounds},
